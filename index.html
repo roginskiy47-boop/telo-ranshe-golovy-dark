@@ -156,7 +156,7 @@
   .nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background-color .3s,box-shadow .3s}
   .nav.is-solid{background:rgba(32,34,38,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--rule)}
   .nav__in{display:flex;align-items:center;gap:32px;height:76px}
-  .nav .brand{font-family:var(--serif);font-size:21px;text-decoration:none;white-space:nowrap;margin-right:auto}
+  .nav .brand{font-family:var(--serif);font-size:19px;line-height:1.15;text-decoration:none;white-space:nowrap;margin-right:auto}
   .nav__links{display:flex;gap:26px;font-size:15px}
   .nav__links a{text-decoration:none;color:var(--ash);padding:6px 0;position:relative;transition:color .2s}
   .nav__links a:hover,.nav__links a.is-active{color:var(--bone)}
@@ -230,6 +230,8 @@
     .module{grid-template-columns:80px 1fr}
     .module p{grid-column:2}
     .program__head{flex-direction:column;align-items:start}
+  }
+  @media (max-width:1140px){
     .nav__links{display:none}
     .nav__burger{display:block}
     .nav .nav__cta{display:none}
@@ -238,6 +240,8 @@
     .nav.is-open .nav__links a{font:300 30px/1.2 var(--serif);color:var(--bone);padding:16px 0;border-bottom:1px solid var(--rule)}
     .nav.is-open .nav__links a.is-active::after{display:none}
     .nav.is-open .nav__links .btn{display:block;margin-top:28px;font:500 16px/1 var(--sans);border:0;text-align:center;padding:20px}
+  }
+  @media (max-width:980px){
     .fit,.steps{grid-template-columns:1fr}
     footer .wrap{grid-template-columns:1fr 1fr}
     footer .wrap>div:first-child{grid-column:1/-1}
@@ -276,7 +280,7 @@
 <!-- МЕНЮ: закреплено при прокрутке -->
 <nav class="nav" id="nav" aria-label="Разделы">
   <div class="wrap nav__in">
-    <a class="brand" href="#top">{{компания}}</a>
+    <a class="brand" href="#top">Центр психологического<br>здоровья</a>
     <div class="nav__links" id="navLinks">
       <a href="#pro">Для кого</a>
       <a href="#approach">Подход</a>
@@ -454,21 +458,21 @@
     <div class="tariffs__grid">
       <article class="tariff">
         <h3>Самостоятельно</h3>
-        <p class="price">{{цена}} ₽</p><p class="note">доступ к записям</p>
+        <p class="price">19 400 ₽</p><p class="note">доступ к записям</p>
         <ul><li>Все видеоуроки</li><li>Практики</li><li>Доступ {{срок}}</li></ul>
-        <a class="btn btn--ghost" href="{{ссылка-записи}}">Выбрать тариф</a>
+        <a class="btn btn--ghost" href="mailto:rabl01@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%83%20%C2%AB%D0%A2%D0%B5%D0%BB%D0%BE%20%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5%20%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%8B%C2%BB%2C%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%C2%BB">Выбрать тариф</a>
       </article>
       <article class="tariff tariff--main">
         <h3>С группой</h3>
-        <p class="price">{{цена}} ₽</p><p class="note">основной формат</p>
+        <p class="price">39 500 ₽</p><p class="note">основной формат</p>
         <ul><li>Всё из тарифа «Самостоятельно»</li><li>Живые встречи</li><li>Чат участников</li></ul>
-        <a class="btn" href="{{ссылка-записи}}">Выбрать тариф</a>
+        <a class="btn" href="mailto:rabl01@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%83%20%C2%AB%D0%A2%D0%B5%D0%BB%D0%BE%20%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5%20%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%8B%C2%BB%2C%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%A1%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B9%C2%BB">Выбрать тариф</a>
       </article>
       <article class="tariff">
         <h3>Лично</h3>
-        <p class="price">{{цена}} ₽</p><p class="note">мест ограничено</p>
+        <p class="price">54 500 ₽</p><p class="note">мест ограничено</p>
         <ul><li>Всё из тарифа «С группой»</li><li>Индивидуальные сессии</li><li>Обратная связь по практикам</li></ul>
-        <a class="btn btn--ghost" href="{{ссылка-записи}}">Выбрать тариф</a>
+        <a class="btn btn--ghost" href="mailto:rabl01@yandex.ru?subject=%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D1%8C%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%83%20%C2%AB%D0%A2%D0%B5%D0%BB%D0%BE%20%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5%20%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%8B%C2%BB%2C%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%9B%D0%B8%D1%87%D0%BD%D0%BE%C2%BB">Выбрать тариф</a>
       </article>
     </div>
     <div class="steps">
@@ -501,7 +505,7 @@
     <h2>Телу можно снова разрешить отдыхать</h2>
     <div class="row">
       <a class="btn" href="#tariffs">Записаться на программу</a>
-      <a class="btn btn--ghost" href="{{соцсети}}">Задать вопрос</a>
+      <a class="btn btn--ghost" href="mailto:rabl01@yandex.ru?subject=%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B5%20%C2%AB%D0%A2%D0%B5%D0%BB%D0%BE%20%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5%20%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%8B%C2%BB">Задать вопрос</a>
     </div>
   </div>
 </section>
@@ -510,7 +514,7 @@
 <footer>
   <div class="wrap">
     <div>
-      <span class="brand">{{компания}}</span>
+      <span class="brand">Центр психологического здоровья</span>
       <p>Онлайн-программа о нервной системе, инстинктах и телесных практиках.</p>
     </div>
     <ul>
@@ -519,11 +523,12 @@
       <li><a href="#faq">Вопросы</a></li>
     </ul>
     <ul>
-      <li><a href="{{соцсети}}">Написать автору</a></li>
-      <li><a href="mailto:{{почта}}">{{почта}}</a></li>
+      <li><a href="mailto:rabl01@yandex.ru?subject=%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B5%20%C2%AB%D0%A2%D0%B5%D0%BB%D0%BE%20%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5%20%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D1%8B%C2%BB">Написать автору</a></li>
+      <li><a href="tel:+79097146372" style="white-space:nowrap">+7 909 714 63 72</a></li>
+      <li><a href="mailto:rabl01@yandex.ru">rabl01@yandex.ru</a></li>
     </ul>
     <div class="legal">
-      <span>© 2026 {{компания}} · {{реквизиты}} (ИП или самозанятый, ИНН)</span>
+      <span>© 2026 ИП «Центр психологического здоровья в Купавне» · ИНН 501205949430</span>
       <span><a href="{{ссылка-политика}}">Политика конфиденциальности</a> · <a href="{{ссылка-оферта}}">Договор-оферта</a></span>
       <span>Программа не заменяет медицинскую помощь</span>
     </div>
